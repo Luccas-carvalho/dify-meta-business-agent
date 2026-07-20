@@ -1,0 +1,86 @@
+identity:
+  author: luccas-carvalho13
+  name: meta_business_agent
+  label:
+    en_US: Meta Business Agent
+    pt_BR: Meta Business Agent
+  description:
+    en_US: Configure and operate a Meta Business Agent (WhatsApp v2) — experimental.
+    pt_BR: Configure e opere um Meta Business Agent (WhatsApp v2) — experimental.
+  icon: icon.svg
+  tags:
+    - utilities
+credentials_for_provider:
+  access_token:
+    type: secret-input
+    required: true
+    label:
+      en_US: Access Token
+      pt_BR: Access Token
+    placeholder:
+      en_US: Meta system-user access token
+      pt_BR: Token de system user da Meta
+    help:
+      en_US: "Scopes: business_management, whatsapp_business_management, whatsapp_business_messaging"
+      pt_BR: "Scopes: business_management, whatsapp_business_management, whatsapp_business_messaging"
+    url: https://developers.facebook.com/documentation/meta-business-agent/
+  phone_number_id:
+    type: text-input
+    required: true
+    label:
+      en_US: WhatsApp Phone Number ID
+      pt_BR: ID do número de WhatsApp
+    placeholder:
+      en_US: e.g. 123456789012345
+      pt_BR: ex. 123456789012345
+    help:
+      en_US: The WhatsApp Business phone number ID that addresses every API call.
+      pt_BR: O ID do número WhatsApp Business que endereça todas as chamadas.
+  api_version:
+    type: select
+    required: false
+    default: '2.0.0'
+    label:
+      en_US: API Version
+      pt_BR: Versão da API
+    placeholder:
+      en_US: Select the Meta Business Agent API version
+      pt_BR: Selecione a versão da API
+    options:
+      - value: '2.0.0'
+        label:
+          en_US: '2.0.0 (Meta Business Agent)'
+          pt_BR: '2.0.0 (Meta Business Agent)'
+      - value: '1.0.0'
+        label:
+          en_US: '1.0.0 (legacy pilot — unsupported)'
+          pt_BR: '1.0.0 (piloto legado — sem suporte)'
+  base_url:
+    type: text-input
+    required: false
+    label:
+      en_US: Base URL (advanced)
+      pt_BR: Base URL (avançado)
+    placeholder:
+      en_US: https://api.facebook.com
+      pt_BR: https://api.facebook.com
+    help:
+      en_US: Override only for testing/mocking. Defaults to https://api.facebook.com
+      pt_BR: Só altere para teste/mock. Padrão https://api.facebook.com
+extra:
+  python:
+    source: provider/meta_business_agent.py
+tools:
+  - tools/check_eligibility.yaml
+  - tools/start_onboarding.yaml
+  - tools/list_skills.yaml
+  - tools/create_skill.yaml
+  - tools/update_skill.yaml
+  - tools/delete_skill.yaml
+  - tools/get_business_info.yaml
+  - tools/update_business_info.yaml
+  - tools/create_faq.yaml
+  - tools/get_settings.yaml
+  - tools/update_settings.yaml
+  - tools/run_agent_test.yaml
+  - tools/release_thread_control.yaml
