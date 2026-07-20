@@ -1,4 +1,4 @@
-author: luccas-carvalho13
+author: Luccas-carvalho
 created_at: '2026-07-20T00:00:00Z'
 description:
   en_US: "Configure and operate a Meta Business Agent (WhatsApp) from Dify: skills, business info, FAQ, settings, agent test, and thread control. Experimental — the Meta Business Agent API is capability/region gated."
@@ -17,6 +17,7 @@ meta:
     version: '3.12'
   version: 0.0.1
 name: meta-business-agent
+privacy: PRIVACY.md
 plugins:
   tools:
     - provider/meta_business_agent.yaml

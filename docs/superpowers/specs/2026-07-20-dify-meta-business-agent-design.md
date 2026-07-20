@@ -1,7 +1,7 @@
 # Design — Dify plugin: Meta Business Agent (tool provider)
 
 - **Date:** 2026-07-20
-- **Author:** luccas-carvalho13
+- **Author:** Luccas-carvalho
 - **Status:** Approved (brainstorm) — pending spec review
 - **Source of truth:** ezchat `admin-back/app/Integrations/BizAI/` + Meta official docs (`developers.facebook.com/documentation/meta-business-agent/reference/{onboard,configure,operate}`)
 
@@ -62,7 +62,7 @@ The same API will later be ported to an **n8n community node** (`n8n-nodes-meta-
 
 ```
 dify-meta-business-agent/            (.difypkg — Python, dify-plugin SDK)
-├── manifest.yaml                    name: meta-business-agent, author: luccas-carvalho13,
+├── manifest.yaml                    name: meta-business-agent, author: Luccas-carvalho,
 │                                    category: tool, meta.minimum_dify_version,
 │                                    resource.permission.tool.enabled: true
 ├── provider/

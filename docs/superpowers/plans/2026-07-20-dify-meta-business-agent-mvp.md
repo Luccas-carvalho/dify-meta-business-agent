@@ -126,7 +126,7 @@ REMOTE_INSTALL_KEY=your-debug-key-from-dify-plugins-page
 - [ ] **Step 7: Create `manifest.yaml`**
 
 ```yaml
-author: luccas-carvalho13
+author: Luccas-carvalho
 created_at: '2026-07-20T00:00:00Z'
 description:
   en_US: "Configure and operate a Meta Business Agent (WhatsApp) from Dify: skills, business info, FAQ, settings, agent test, and thread control. Experimental — the Meta Business Agent API is capability/region gated."
@@ -1065,7 +1065,7 @@ class MetaBusinessAgentProvider(ToolProvider):
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: meta_business_agent
   label:
     en_US: Meta Business Agent
@@ -1243,7 +1243,7 @@ Create one `.yaml` per tool. All share `extra.python.source: tools/<name>.py`. B
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: check_eligibility
   label:
     en_US: Check Eligibility
@@ -1263,7 +1263,7 @@ parameters: []
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: start_onboarding
   label:
     en_US: Start Onboarding
@@ -1295,7 +1295,7 @@ parameters:
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: list_skills
   label:
     en_US: List Skills
@@ -1326,7 +1326,7 @@ parameters:
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: create_skill
   label:
     en_US: Create Skill
@@ -1379,7 +1379,7 @@ parameters:
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: update_skill
   label:
     en_US: Update Skill
@@ -1443,7 +1443,7 @@ parameters:
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: delete_skill
   label:
     en_US: Delete Skill
@@ -1474,7 +1474,7 @@ parameters:
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: get_business_info
   label:
     en_US: Get Business Info
@@ -1494,7 +1494,7 @@ parameters: []
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: update_business_info
   label:
     en_US: Update Business Info
@@ -1558,7 +1558,7 @@ parameters:
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: create_faq
   label:
     en_US: Create FAQ
@@ -1600,7 +1600,7 @@ parameters:
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: get_settings
   label:
     en_US: Get Settings
@@ -1620,7 +1620,7 @@ parameters: []
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: update_settings
   label:
     en_US: Update Settings
@@ -1726,7 +1726,7 @@ parameters:
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: run_agent_test
   label:
     en_US: Run Agent Test
@@ -1768,7 +1768,7 @@ parameters:
 
 ```yaml
 identity:
-  author: luccas-carvalho13
+  author: Luccas-carvalho
   name: release_thread_control
   label:
     en_US: Release Thread Control

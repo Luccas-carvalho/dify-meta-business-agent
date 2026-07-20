@@ -21,8 +21,8 @@ skills, business info, FAQ, settings, agent test, and thread control.
 
 ## Development
 ```bash
-pip install -r requirements.txt
-python -m pytest -q          # tests the pure core/
+uv sync                      # or: pip install -e .
+uv run pytest -q             # tests the pure core/
 cp .env.example .env         # fill REMOTE_INSTALL_* from your Dify Plugins page
 python -m main               # remote-debug against a Dify instance
 ```
@@ -31,3 +31,8 @@ python -m main               # remote-debug against a Dify instance
 ```bash
 dify plugin package ./dify-meta-business-agent   # from the parent dir -> .difypkg
 ```
+
+## Source & marketplace
+- Source repository: https://github.com/Luccas-carvalho13/dify-meta-business-agent
+- Submitted to the Dify Marketplace via `langgenius/dify-plugins`.
+- Privacy policy: [PRIVACY.md](PRIVACY.md)
