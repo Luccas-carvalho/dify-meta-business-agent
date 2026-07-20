@@ -1,0 +1,31 @@
+author: luccas-carvalho13
+created_at: '2026-07-20T00:00:00Z'
+description:
+  en_US: "Configure and operate a Meta Business Agent (WhatsApp) from Dify: skills, business info, FAQ, settings, agent test, and thread control. Experimental — the Meta Business Agent API is capability/region gated."
+  pt_BR: "Configure e opere um Meta Business Agent (WhatsApp) pelo Dify: skills, dados do negócio, FAQ, settings, teste do agente e thread control. Experimental — a API do Meta Business Agent tem acesso restrito."
+icon: icon.svg
+label:
+  en_US: Meta Business Agent
+  pt_BR: Meta Business Agent
+meta:
+  arch:
+    - amd64
+    - arm64
+  runner:
+    entrypoint: main
+    language: python
+    version: '3.12'
+  version: 0.0.1
+name: meta-business-agent
+plugins:
+  tools:
+    - provider/meta_business_agent.yaml
+resource:
+  memory: 1048576
+  permission:
+    tool:
+      enabled: true
+tags:
+  - utilities
+type: plugin
+version: 0.1.0
