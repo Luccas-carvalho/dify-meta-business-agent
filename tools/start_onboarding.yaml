@@ -1,0 +1,27 @@
+identity:
+  author: luccas-carvalho13
+  name: start_onboarding
+  label:
+    en_US: Start Onboarding
+    pt_BR: Iniciar Onboarding
+description:
+  human:
+    en_US: Provision the Meta Business Agent for this number.
+    pt_BR: Provisiona o Meta Business Agent para este número.
+  llm: Starts onboarding to create the Meta Business Agent entities for the configured number.
+extra:
+  python:
+    source: tools/start_onboarding.py
+parameters:
+  - name: channel
+    form: form
+    type: string
+    required: false
+    default: whatsapp
+    label:
+      en_US: Channel
+      pt_BR: Canal
+    human_description:
+      en_US: Channel to onboard (default whatsapp).
+      pt_BR: Canal para onboarding (padrão whatsapp).
+    llm_description: The channel to onboard; defaults to "whatsapp".

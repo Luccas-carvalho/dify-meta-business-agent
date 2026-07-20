@@ -1,0 +1,15 @@
+identity:
+  author: luccas-carvalho13
+  name: get_business_info
+  label:
+    en_US: Get Business Info
+    pt_BR: Obter Dados do Negócio
+description:
+  human:
+    en_US: Fetch the agent's business info.
+    pt_BR: Busca os dados do negócio do agente.
+  llm: Returns the business info configured on the Meta Business Agent.
+extra:
+  python:
+    source: tools/get_business_info.py
+parameters: []

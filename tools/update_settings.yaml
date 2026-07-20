@@ -1,0 +1,101 @@
+identity:
+  author: luccas-carvalho13
+  name: update_settings
+  label:
+    en_US: Update Settings
+    pt_BR: Atualizar Configurações
+description:
+  human:
+    en_US: Update rollout, handoff, follow-up and audience settings.
+    pt_BR: Atualiza rollout, handoff, follow-up e audiência.
+  llm: Updates agent settings. All fields optional; only provided ones are changed.
+extra:
+  python:
+    source: tools/update_settings.py
+parameters:
+  - name: rollout_enabled
+    form: llm
+    type: boolean
+    required: false
+    label:
+      en_US: Rollout Enabled
+      pt_BR: Rollout Ativo
+    human_description:
+      en_US: Turn the agent on/off for live traffic.
+      pt_BR: Liga/desliga o agente no tráfego real.
+    llm_description: Whether the agent is active for live traffic.
+  - name: handoff_enabled
+    form: llm
+    type: boolean
+    required: false
+    label:
+      en_US: Handoff Enabled
+      pt_BR: Handoff Ativo
+    human_description:
+      en_US: Enable human handoff.
+      pt_BR: Habilita transferência para humano.
+    llm_description: Whether human handoff is enabled.
+  - name: handoff_message
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Handoff Message
+      pt_BR: Mensagem de Handoff
+    human_description:
+      en_US: Message shown when handing off.
+      pt_BR: Mensagem exibida ao transferir.
+    llm_description: Message sent when handing off to a human.
+  - name: followup_enabled
+    form: llm
+    type: boolean
+    required: false
+    label:
+      en_US: Follow-up Enabled
+      pt_BR: Follow-up Ativo
+    human_description:
+      en_US: Enable follow-up messages.
+      pt_BR: Habilita mensagens de follow-up.
+    llm_description: Whether follow-up messages are enabled.
+  - name: followup_interval_seconds
+    form: llm
+    type: number
+    required: false
+    label:
+      en_US: Follow-up Interval (seconds)
+      pt_BR: Intervalo de Follow-up (segundos)
+    human_description:
+      en_US: Seconds before a follow-up is sent.
+      pt_BR: Segundos antes de enviar o follow-up.
+    llm_description: Number of seconds before sending a follow-up.
+  - name: followup_message
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Follow-up Message
+      pt_BR: Mensagem de Follow-up
+    human_description:
+      en_US: The follow-up message text.
+      pt_BR: O texto da mensagem de follow-up.
+    llm_description: The follow-up message text.
+  - name: ai_audience
+    form: llm
+    type: select
+    required: false
+    label:
+      en_US: AI Audience
+      pt_BR: Audiência da IA
+    human_description:
+      en_US: Who the AI answers.
+      pt_BR: Quem a IA atende.
+    llm_description: Which audience the AI serves.
+    options:
+      - value: EVERYONE
+        label:
+          en_US: Everyone
+          pt_BR: Todos
+      - value: ALLOWLISTED_ONLY
+        label:
+          en_US: Allowlisted only
+          pt_BR: Apenas lista permitida

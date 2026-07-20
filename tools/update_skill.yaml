@@ -1,0 +1,59 @@
+identity:
+  author: luccas-carvalho13
+  name: update_skill
+  label:
+    en_US: Update Skill
+    pt_BR: Atualizar Skill
+description:
+  human:
+    en_US: Update an existing skill by its Meta id.
+    pt_BR: Atualiza uma skill existente pelo id da Meta.
+  llm: Updates a skill identified by skill_id on the Meta Business Agent.
+extra:
+  python:
+    source: tools/update_skill.py
+parameters:
+  - name: skill_id
+    form: llm
+    type: string
+    required: true
+    label:
+      en_US: Skill ID
+      pt_BR: ID da Skill
+    human_description:
+      en_US: Meta id of the skill to update.
+      pt_BR: ID Meta da skill a atualizar.
+    llm_description: The Meta id of the skill to update.
+  - name: skill
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Skill (instruction body)
+      pt_BR: Skill (corpo da instrução)
+    human_description:
+      en_US: New instruction text (max 20000 chars).
+      pt_BR: Novo texto da instrução (máx 20000 caracteres).
+    llm_description: New instruction body. Max 20000 characters.
+  - name: title
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Title
+      pt_BR: Título
+    human_description:
+      en_US: New title (max 64 chars).
+      pt_BR: Novo título (máx 64 caracteres).
+    llm_description: New short title. Max 64 characters.
+  - name: description
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Description
+      pt_BR: Descrição
+    human_description:
+      en_US: New description (max 1024 chars).
+      pt_BR: Nova descrição (máx 1024 caracteres).
+    llm_description: New short description. Max 1024 characters.

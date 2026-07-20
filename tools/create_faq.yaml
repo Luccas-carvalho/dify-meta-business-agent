@@ -1,0 +1,37 @@
+identity:
+  author: luccas-carvalho13
+  name: create_faq
+  label:
+    en_US: Create FAQ
+    pt_BR: Criar FAQ
+description:
+  human:
+    en_US: Add a question/answer pair to the agent.
+    pt_BR: Adiciona um par pergunta/resposta ao agente.
+  llm: Creates an FAQ entry with a question and answer.
+extra:
+  python:
+    source: tools/create_faq.py
+parameters:
+  - name: question
+    form: llm
+    type: string
+    required: true
+    label:
+      en_US: Question
+      pt_BR: Pergunta
+    human_description:
+      en_US: The FAQ question.
+      pt_BR: A pergunta do FAQ.
+    llm_description: The FAQ question text.
+  - name: answer
+    form: llm
+    type: string
+    required: true
+    label:
+      en_US: Answer
+      pt_BR: Resposta
+    human_description:
+      en_US: The FAQ answer.
+      pt_BR: A resposta do FAQ.
+    llm_description: The FAQ answer text.

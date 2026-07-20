@@ -1,0 +1,48 @@
+identity:
+  author: luccas-carvalho13
+  name: create_skill
+  label:
+    en_US: Create Skill
+    pt_BR: Criar Skill
+description:
+  human:
+    en_US: Create a skill (instruction) for the agent.
+    pt_BR: Cria uma skill (instrução) para o agente.
+  llm: Creates a skill on the Meta Business Agent. `skill` is the instruction body.
+extra:
+  python:
+    source: tools/create_skill.py
+parameters:
+  - name: skill
+    form: llm
+    type: string
+    required: true
+    label:
+      en_US: Skill (instruction body)
+      pt_BR: Skill (corpo da instrução)
+    human_description:
+      en_US: The instruction text (max 20000 chars).
+      pt_BR: O texto da instrução (máx 20000 caracteres).
+    llm_description: The instruction body for the skill. Max 20000 characters.
+  - name: title
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Title
+      pt_BR: Título
+    human_description:
+      en_US: Short title (max 64 chars).
+      pt_BR: Título curto (máx 64 caracteres).
+    llm_description: A short title for the skill. Max 64 characters.
+  - name: description
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Description
+      pt_BR: Descrição
+    human_description:
+      en_US: Short description (max 1024 chars).
+      pt_BR: Descrição curta (máx 1024 caracteres).
+    llm_description: A short description of the skill. Max 1024 characters.

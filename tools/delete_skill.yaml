@@ -1,0 +1,26 @@
+identity:
+  author: luccas-carvalho13
+  name: delete_skill
+  label:
+    en_US: Delete Skill
+    pt_BR: Excluir Skill
+description:
+  human:
+    en_US: Delete a skill by its Meta id.
+    pt_BR: Exclui uma skill pelo id da Meta.
+  llm: Deletes a skill identified by skill_id.
+extra:
+  python:
+    source: tools/delete_skill.py
+parameters:
+  - name: skill_id
+    form: llm
+    type: string
+    required: true
+    label:
+      en_US: Skill ID
+      pt_BR: ID da Skill
+    human_description:
+      en_US: Meta id of the skill to delete.
+      pt_BR: ID Meta da skill a excluir.
+    llm_description: The Meta id of the skill to delete.

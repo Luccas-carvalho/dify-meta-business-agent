@@ -1,0 +1,37 @@
+identity:
+  author: luccas-carvalho13
+  name: run_agent_test
+  label:
+    en_US: Run Agent Test
+    pt_BR: Testar Agente
+description:
+  human:
+    en_US: Send a test message through the agent pipeline (no real consumer).
+    pt_BR: Envia uma mensagem de teste pelo pipeline do agente (sem consumidor real).
+  llm: Runs one message through the Meta Business Agent test endpoint and returns its reply.
+extra:
+  python:
+    source: tools/run_agent_test.py
+parameters:
+  - name: user_msg
+    form: llm
+    type: string
+    required: true
+    label:
+      en_US: User Message
+      pt_BR: Mensagem do Usuário
+    human_description:
+      en_US: The message to send to the agent.
+      pt_BR: A mensagem a enviar ao agente.
+    llm_description: The user message to run through the agent.
+  - name: conversation_id
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Conversation ID
+      pt_BR: ID da Conversa
+    human_description:
+      en_US: Continue a prior test conversation.
+      pt_BR: Continua uma conversa de teste anterior.
+    llm_description: Optional conversation id to continue a test thread.

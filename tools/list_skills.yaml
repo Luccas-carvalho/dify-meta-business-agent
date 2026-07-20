@@ -1,0 +1,26 @@
+identity:
+  author: luccas-carvalho13
+  name: list_skills
+  label:
+    en_US: List Skills
+    pt_BR: Listar Skills
+description:
+  human:
+    en_US: List the agent's skills (instructions).
+    pt_BR: Lista as skills (instruções) do agente.
+  llm: Returns the list of skills configured on the Meta Business Agent.
+extra:
+  python:
+    source: tools/list_skills.py
+parameters:
+  - name: agent_id
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Agent ID
+      pt_BR: ID do Agente
+    human_description:
+      en_US: Optional Meta agent id to scope the list.
+      pt_BR: ID do agente Meta (opcional) para filtrar.
+    llm_description: Optional Meta agent id to scope the skills list.

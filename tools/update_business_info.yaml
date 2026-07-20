@@ -1,0 +1,59 @@
+identity:
+  author: luccas-carvalho13
+  name: update_business_info
+  label:
+    en_US: Update Business Info
+    pt_BR: Atualizar Dados do Negócio
+description:
+  human:
+    en_US: Replace the agent's business info (full replace).
+    pt_BR: Substitui os dados do negócio do agente (substituição total).
+  llm: Full-replace the business info. Provide description and optional contact fields.
+extra:
+  python:
+    source: tools/update_business_info.py
+parameters:
+  - name: description
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Business Description
+      pt_BR: Descrição do Negócio
+    human_description:
+      en_US: What the business does.
+      pt_BR: O que o negócio faz.
+    llm_description: A description of what the business does.
+  - name: email
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Contact Email
+      pt_BR: E-mail de Contato
+    human_description:
+      en_US: Contact email address.
+      pt_BR: E-mail de contato.
+    llm_description: Contact email address.
+  - name: hours_of_operation
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Hours of Operation
+      pt_BR: Horário de Funcionamento
+    human_description:
+      en_US: Business hours.
+      pt_BR: Horário de funcionamento.
+    llm_description: Business hours of operation.
+  - name: address
+    form: llm
+    type: string
+    required: false
+    label:
+      en_US: Address
+      pt_BR: Endereço
+    human_description:
+      en_US: Business address.
+      pt_BR: Endereço do negócio.
+    llm_description: Business physical address.

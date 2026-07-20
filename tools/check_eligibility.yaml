@@ -1,0 +1,15 @@
+identity:
+  author: luccas-carvalho13
+  name: check_eligibility
+  label:
+    en_US: Check Eligibility
+    pt_BR: Verificar Elegibilidade
+description:
+  human:
+    en_US: Check whether this WhatsApp number can use the Meta Business Agent.
+    pt_BR: Verifica se este número de WhatsApp pode usar o Meta Business Agent.
+  llm: Returns whether the configured WhatsApp phone number is eligible for the Meta Business Agent.
+extra:
+  python:
+    source: tools/check_eligibility.py
+parameters: []

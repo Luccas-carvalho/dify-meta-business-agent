@@ -1,0 +1,15 @@
+identity:
+  author: luccas-carvalho13
+  name: get_settings
+  label:
+    en_US: Get Settings
+    pt_BR: Obter Configurações
+description:
+  human:
+    en_US: Fetch the agent's settings (rollout/handoff/followup/audience).
+    pt_BR: Busca as configurações do agente (rollout/handoff/followup/audiência).
+  llm: Returns the agent settings.
+extra:
+  python:
+    source: tools/get_settings.py
+parameters: []

@@ -1,0 +1,26 @@
+identity:
+  author: luccas-carvalho13
+  name: release_thread_control
+  label:
+    en_US: Release Thread Control
+    pt_BR: Liberar Controle da Conversa
+description:
+  human:
+    en_US: Release AI control of a conversation (hand to human, no auto-responder).
+    pt_BR: Libera o controle da IA numa conversa (passa para humano, sem auto-resposta).
+  llm: Releases the AI's control of the conversation for the given consumer phone number.
+extra:
+  python:
+    source: tools/release_thread_control.py
+parameters:
+  - name: to
+    form: llm
+    type: string
+    required: true
+    label:
+      en_US: Consumer Phone (E.164)
+      pt_BR: Telefone do Consumidor (E.164)
+    human_description:
+      en_US: The consumer phone number in E.164 format.
+      pt_BR: O número do consumidor no formato E.164.
+    llm_description: The consumer phone number in E.164 format (e.g. 5511999999999).
