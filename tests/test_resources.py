@@ -113,3 +113,24 @@ def test_release_thread_control_uses_root_relative_path():
     assert call(fc)["body"] == {
         "messaging_product": "whatsapp", "action": "release", "to": "5511999999999",
     }
+
+
+def test_resources_from_credentials_builds_client():
+    from core import resources_from_credentials
+    r = resources_from_credentials({
+        "access_token": "TOK", "phone_number_id": "PNID",
+    })
+    assert r.client.access_token == "TOK"
+    assert r.client.phone_number_id == "PNID"
+    assert r.client.api_version == "2.0.0"
+    assert r.client.base_url == "https://api.facebook.com"
+
+
+def test_resources_from_credentials_respects_overrides():
+    from core import resources_from_credentials
+    r = resources_from_credentials({
+        "access_token": "T", "phone_number_id": "P",
+        "api_version": "1.0.0", "base_url": "https://mock.local/",
+    })
+    assert r.client.api_version == "1.0.0"
+    assert r.client.base_url == "https://mock.local"
