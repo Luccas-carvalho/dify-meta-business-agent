@@ -33,3 +33,16 @@ class FakeSession:
         if self.exc is not None:
             raise self.exc
         return self.response
+
+
+class FakeClient:
+    """Records request() calls and returns a canned value; mimics MetaBusinessAgentClient."""
+
+    def __init__(self, phone_number_id="PNID", return_value=None):
+        self.phone_number_id = phone_number_id
+        self.return_value = return_value if return_value is not None else {"ok": True}
+        self.calls = []
+
+    def request(self, method, path, body=None, query=None):
+        self.calls.append({"method": method, "path": path, "body": body, "query": query})
+        return self.return_value
